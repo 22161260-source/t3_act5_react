@@ -305,11 +305,11 @@ Aquí, `contador` guarda el número actual y `setContador` se llama directamente
 
 ### d) Enlace del repositorio de GitHub
 
-🔗 [https://github.com/tu-usuario/t3_act5_react](https://github.com/22161260-source/t3_act5_react)
+🔗 (https://github.com/22161260-source/t3_act5_react)
 
-### e) Enlace del proyecto desplegado en GitHub Pages
+### e) Enlace del proyecto desplegado en Gh_Pages
 
-🔗 [https://tu-usuario.github.io/t3_act5_react](https://tu-usuario.github.io/t3_act5_react)
+🔗 (https://22161260-source.github.io/t3_act5_react/)
 
 ---
 
