@@ -1,10 +1,10 @@
-# ⚛️ Mi primera aplicación en React
+#  Mi primera aplicación en React
 
 Proyecto de práctica creado con **Vite + React**, como parte de la actividad *"Curso React"*. La aplicación integra los conceptos fundamentales de React: componentes funcionales, props, estado (`useState`), eventos y renderizado dinámico de listas.
 
 ---
 
-## 📋 Descripción del proyecto
+##  Descripción del proyecto
 
 Esta mini aplicación combina distintos componentes que demuestran los conceptos aprendidos durante el curso:
 
@@ -15,7 +15,7 @@ Esta mini aplicación combina distintos componentes que demuestran los conceptos
 | `Contador.jsx` | Componente con **estado** (`useState`) que permite aumentar y disminuir un valor numérico mediante botones. |
 | `ListaTareas.jsx` | Componente que renderiza dinámicamente una lista de tareas usando `.map()` sobre un arreglo. |
 
-### 🖼️ Vista previa de la app
+###  Vista previa de la app
 
 - **Título:** Mi primera aplicación en React
 - **Perfil:** Nombre — Ivone Vargas · Carrera — Ingeniería en Sistemas Computacionales
@@ -28,11 +28,11 @@ Esta mini aplicación combina distintos componentes que demuestran los conceptos
 
 ---
 
-## 💻 Código de los componentes
+##  Código de los componentes
 
 ### `Saludo.jsx` — Componente funcional simple
 
-```javascriptreact
+```jsx
 function Saludo() {
   return (
     <div className="tarjeta">
@@ -49,7 +49,7 @@ Es el componente más básico de la app: no recibe props ni maneja estado, solo 
 
 ### `Perfil.jsx` — Componente con props
 
-```javascriptreact
+```jsx
 function Perfil(props) {
 
   return (
@@ -71,7 +71,7 @@ Este componente recibe la información a través del objeto `props`, específica
 
 ### `Contador.jsx` — Componente con estado (useState)
 
-```javascriptreact
+```jsx
 import { useState } from "react";
 
 function Contador() {
@@ -101,7 +101,7 @@ Aquí se usa el Hook `useState` para crear la variable `contador` (inicializada 
 
 ### `ListaTareas.jsx` — Lista renderizada dinámicamente
 
-```javascriptreact
+```jsx
 function ListaTareas() {
 
   const tareas = [
@@ -131,7 +131,7 @@ El arreglo `tareas` se recorre con `.map()` para generar dinámicamente un eleme
 
 ### `App.jsx` — Componente principal
 
-```javascriptreact
+```jsx
 import "./App.css";
 import Saludo from "./components/Saludo";
 import Perfil from "./components/Perfil";
@@ -212,7 +212,7 @@ Define el estilo general de la app: fondo claro, tipografía, y la clase `.tarje
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - [React](https://react.dev/)
 - [Vite](https://vitejs.dev/)
@@ -222,7 +222,7 @@ Define el estilo general de la app: fondo claro, tipografía, y la clase `.tarje
 
 ---
 
-## 🚀 Cómo correr el proyecto localmente
+##  Cómo correr el proyecto localmente
 
 ```bash
 # Clonar el repositorio
@@ -242,7 +242,7 @@ El proyecto quedará disponible en `http://localhost:5173/`.
 
 ---
 
-## 🌐 Despliegue en GitHub Pages
+##  Despliegue en GitHub Pages
 
 El proyecto fue desplegado utilizando el paquete `gh-pages`:
 
@@ -266,7 +266,7 @@ Scripts agregados en `package.json`:
 
 ---
 
-## ❓ Cuestionario
+##  Cuestionario
 
 ### a) ¿Qué diferencia hay entre props y state en React?
 
@@ -286,7 +286,7 @@ La `key` le permite a React identificar de forma única cada elemento dentro de 
 
 En mi mini aplicación lo usé en el componente `Contador.jsx` para manejar el valor numérico que se muestra en pantalla:
 
-```javascriptreact
+```jsx
 const [contador, setContador] = useState(0);
 
 <p>Valor: {contador}</p>
@@ -304,7 +304,7 @@ Aquí, `contador` guarda el número actual y `setContador` se llama directamente
 
 ### d) Enlace del repositorio de GitHub
 
-🔗 [https://github.com/tu-usuario/t3_act5_react](https://github.com/tu-usuario/t3_act5_react)
+🔗 [https://github.com/tu-usuario/t3_act5_react](https://github.com/22161260-source/t3_act5_react)
 
 ### e) Enlace del proyecto desplegado en GitHub Pages
 
@@ -312,6 +312,6 @@ Aquí, `contador` guarda el número actual y `setContador` se llama directamente
 
 ---
 
-## 👩‍💻 Autora
+##  Autora
 
 **Ivone Vargas** — Ingeniería en Sistemas Computacionales
