@@ -1,16 +1,50 @@
-# React + Vite
+# T3 Act 5 - React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación desarrollada con React y Vite que muestra varios componentes interactivos, incluyendo un saludo, un contador, una lista de tareas y un perfil de usuario.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Interfaz sencilla y moderna
+- Componentes reutilizables en React
+- Diseño básico con estilos personalizados
+- Preparado para ser desplegado en GitHub Pages
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/22161260-source/t3_act5_react.git
+   ```
+2. Ingresa al directorio del proyecto:
+   ```bash
+   cd t3_act5_react
+   ```
+3. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+4. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+
+## Scripts disponibles
+
+- `npm run dev` - Inicia el proyecto en modo desarrollo
+- `npm run build` - Genera la versión lista para producción
+- `npm run preview` - Previsualiza la build localmente
+
+## Despliegue
+
+Este proyecto está configurado para desplegarse en GitHub Pages.
+
+## Autor
+
+Ivonne
