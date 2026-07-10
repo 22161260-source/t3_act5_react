@@ -226,7 +226,7 @@ Define el estilo general de la app: fondo claro, tipografía, y la clase `.tarje
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/t3_act5_react.git
+git clone https://github.com/22161260-source/t3_act5_react
 
 # Entrar a la carpeta del proyecto
 cd t3_act5_react
@@ -312,6 +312,4 @@ Aquí, `contador` guarda el número actual y `setContador` se llama directamente
 
 ---
 
-##  Autora
 
-**Ivone Vargas** — Ingeniería en Sistemas Computacionales
