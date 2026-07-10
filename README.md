@@ -1,4 +1,5 @@
-#  Mi primera aplicación en React
+#  Introducción a React - Fundamentos y Primer Componente
+
 
 Proyecto de práctica creado con **Vite + React**, como parte de la actividad *"Curso React"*. La aplicación integra los conceptos fundamentales de React: componentes funcionales, props, estado (`useState`), eventos y renderizado dinámico de listas.
 
